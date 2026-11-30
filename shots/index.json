@@ -6,7 +6,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -18,7 +18,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -30,7 +30,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -42,7 +42,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -53,7 +53,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play2"
@@ -64,7 +64,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -84,7 +84,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -94,7 +94,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -105,7 +105,7 @@
     "play1",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1"
@@ -117,7 +117,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play2"
@@ -130,7 +130,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -144,7 +144,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -158,7 +158,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -171,7 +171,7 @@
     "play1",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1"
@@ -184,7 +184,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -198,7 +198,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -209,12 +209,14 @@
   "Shadow-Streets": {
    "bot": [
     "play1",
+    "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
-    "play1"
+    "play1",
+    "play2"
    ],
    "thumb": true
   },
@@ -224,7 +226,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -236,7 +238,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -256,7 +258,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -267,7 +269,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play2"
@@ -278,7 +280,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -289,7 +291,7 @@
     "play1",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1"
@@ -301,7 +303,7 @@
     "play1",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1"
@@ -314,7 +316,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -326,7 +328,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -338,7 +340,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -352,7 +354,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -376,7 +378,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -388,7 +390,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -400,7 +402,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -413,7 +415,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play2"
@@ -426,7 +428,21 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
+   "shots": [
+    "title",
+    "play1",
+    "play2"
+   ],
+   "thumb": true
+  },
+  "fieldmark": {
+   "bot": [
+    "play1",
+    "play2",
+    "title"
+   ],
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -440,7 +456,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -454,7 +470,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -466,7 +482,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -476,7 +492,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -484,11 +500,13 @@
   },
   "hoard-defense": {
    "bot": [
+    "play1",
     "title"
    ],
-   "captured": "2026-11-16",
+   "captured": "2026-11-30",
    "shots": [
-    "title"
+    "title",
+    "play1"
    ],
    "thumb": true
   },
@@ -498,7 +516,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -512,7 +530,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -525,7 +543,7 @@
     "play1",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1"
@@ -536,7 +554,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -547,7 +565,7 @@
     "play1",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1"
@@ -560,7 +578,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -572,7 +590,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -582,7 +600,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -592,7 +610,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -600,11 +618,15 @@
   },
   "shadowline": {
    "bot": [
+    "play1",
+    "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
-    "title"
+    "title",
+    "play1",
+    "play2"
    ],
    "thumb": true
   },
@@ -613,7 +635,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play2"
@@ -624,7 +646,7 @@
    "bot": [
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title"
    ],
@@ -633,12 +655,14 @@
   "tactics-core": {
    "bot": [
     "play1",
+    "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
-    "play1"
+    "play1",
+    "play2"
    ],
    "thumb": true
   },
@@ -648,7 +672,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -662,7 +686,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -676,7 +700,7 @@
     "play2",
     "title"
    ],
-   "captured": "2026-11-23",
+   "captured": "2026-11-30",
    "shots": [
     "title",
     "play1",
@@ -685,5 +709,5 @@
    "thumb": true
   }
  },
- "updated": "2026-11-23T22:20:57Z"
+ "updated": "2026-11-30T23:23:21Z"
 }
